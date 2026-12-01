@@ -272,19 +272,19 @@ input {
   position: absolute;
   z-index: 1;
   left: 50%;
-  top: 24%;
+  top: 18%;
   transform: translateX(-50%);
   text-align: center;
-  width: min(560px, 88vw);
+  width: min(420px, 86vw);
 }
 
 .hero-script-img {
   position: relative;
   display: block;
-  width: min(420px, 72vw);
+  width: min(260px, 46vw);
   height: auto;
   object-fit: contain;
-  margin: 0 auto 16px;
+  margin: 0 auto 12px;
 }
 
 .hero-hand span {
@@ -631,6 +631,16 @@ input {
   fill: var(--ink);
 }
 
+@media (max-height: 900px) {
+  .hero-copy {
+    top: 15%;
+  }
+
+  .hero-script-img {
+    width: min(200px, 42vw);
+  }
+}
+
 @media (max-width: 1100px) {
   .nav-side {
     display: none;
@@ -663,12 +673,11 @@ input {
   }
 
   .hero-copy {
-    top: 20%;
-    transform: translateX(-50%);
+    top: 17%;
   }
 
   .hero-script-img {
-    width: min(300px, 78vw);
+    width: min(220px, 58vw);
   }
   .page-music,
   .video-grid,
