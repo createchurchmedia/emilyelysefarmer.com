@@ -4,12 +4,11 @@ import { SocialIcon } from "./icons";
 import { site } from "@/lib/site";
 
 const left = [
-  { href: "/tour", label: "Tour" },
   { href: "/music", label: "Music" },
   { href: "/videos", label: "Videos" },
+  { href: "/about", label: "About" },
 ];
 const right = [
-  { href: "/about", label: "About" },
   { href: "/signup", label: "Sign up" },
   { href: "/store", label: "Shop" },
 ];
