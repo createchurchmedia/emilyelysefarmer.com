@@ -21,7 +21,7 @@ function AboutPage() {
       <SiteHeader />
       <main id="main" className="page-about">
         <h1 className="script-title rise">
-          <img src="/images/titles/about.png" alt="About" />
+          <img src="/images/titles/about.png?v=black" alt="About" />
         </h1>
         <SocialRow />
         <img

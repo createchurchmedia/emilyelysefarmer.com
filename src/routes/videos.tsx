@@ -12,7 +12,7 @@ function VideosPage() {
       <SiteHeader />
       <main id="main" className="page-signup">
         <h1 className="script-title rise">
-          <img src="/images/titles/videos.png" alt="Videos" />
+          <img src="/images/titles/videos.png?v=black" alt="Videos" />
         </h1>
         <div className="video-grid">
           <figure>

@@ -12,7 +12,7 @@ function TourPage() {
       <SiteHeader />
       <main id="main" className="page-signup">
         <h1 className="script-title rise">
-          <img src="/images/titles/tour.png" alt="Tour" />
+          <img src="/images/titles/tour.png?v=black" alt="Tour" />
         </h1>
         <p className="center-note">No current tour dates available.</p>
         <p className="center-note">

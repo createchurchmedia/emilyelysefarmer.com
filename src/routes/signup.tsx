@@ -13,7 +13,7 @@ function SignupPage() {
       <SiteHeader />
       <main id="main" className="page-signup">
         <h1 className="script-title rise">
-          <img src="/images/titles/signup.png" alt="Sign up" />
+          <img src="/images/titles/signup.png?v=black" alt="Sign up" />
         </h1>
         <p className="center-note">
           Leave your name and email, and optionally a phone number, for an alert when

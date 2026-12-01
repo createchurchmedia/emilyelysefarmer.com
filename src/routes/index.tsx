@@ -20,7 +20,7 @@ function HomePage() {
           <div className="hero-copy">
             <img
               className="hero-script-img"
-              src="/images/new-music-script.png?v=gap4"
+              src="/images/new-music-script.png?v=black"
               alt="New music coming soon"
             />
             <a className="btn ghost" href="/signup">

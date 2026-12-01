@@ -12,7 +12,7 @@ function StorePage() {
       <SiteHeader />
       <main id="main" className="page-signup">
         <h1 className="script-title rise">
-          <img src="/images/titles/shop.png" alt="Shop" />
+          <img src="/images/titles/shop.png?v=black" alt="Shop" />
         </h1>
         <p className="center-note">New items coming soon.</p>
         <div className="shop-grid">
