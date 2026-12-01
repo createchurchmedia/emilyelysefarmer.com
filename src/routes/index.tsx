@@ -23,9 +23,6 @@ function HomePage() {
               src="/images/new-music-script.png?v=black"
               alt="New music coming soon"
             />
-            <a className="btn ghost" href="/signup">
-              Follow along
-            </a>
           </div>
         </section>
         <p className="hero-bar">New EP coming soon</p>

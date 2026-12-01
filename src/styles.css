@@ -281,7 +281,7 @@ input {
 .hero-script-img {
   position: relative;
   display: block;
-  width: min(260px, 46vw);
+  width: min(340px, 58vw);
   height: auto;
   object-fit: contain;
   margin: 0 auto 12px;
@@ -637,7 +637,7 @@ input {
   }
 
   .hero-script-img {
-    width: min(200px, 42vw);
+    width: min(280px, 52vw);
   }
 }
 
@@ -677,7 +677,7 @@ input {
   }
 
   .hero-script-img {
-    width: min(220px, 58vw);
+    width: min(300px, 64vw);
   }
   .page-music,
   .video-grid,
