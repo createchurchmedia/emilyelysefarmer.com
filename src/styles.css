@@ -610,7 +610,13 @@ input {
   margin: 22px 0 24px;
 }
 
+.footer-main .socials {
+  gap: 24px;
+}
+
 .footer-main .socials svg {
+  width: 26px;
+  height: 26px;
   fill: #fff;
 }
 
