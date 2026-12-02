@@ -168,9 +168,6 @@ export function SiteFooter() {
         <p className="fine">
           © {new Date().getFullYear()} Emily Elyse Farmer. All rights reserved.
         </p>
-        <p className="fine">
-          <a href={`mailto:${site.email}`}>{site.email}</a>
-        </p>
       </div>
     </footer>
   );
