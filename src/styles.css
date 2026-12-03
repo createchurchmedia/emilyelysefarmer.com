@@ -473,17 +473,17 @@ input {
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
 }
 
-/* Each title image is sized so its capital letter matches About. */
+/* Every title image uses the same scale as About (257px tall source at 48px), so the handwriting reads as one size. */
 .script-title img.title-videos {
-  height: 56px;
+  height: 52px;
 }
 
 .script-title img.title-signup {
-  height: 71px;
+  height: 88px;
 }
 
 .script-title img.title-shop {
-  height: 73px;
+  height: 74px;
 }
 
 .script-title img.title-music {

@@ -25,7 +25,7 @@ function HomePage() {
             />
           </div>
         </section>
-        <p className="hero-bar">New EP coming soon</p>
+        <p className="hero-bar">The new EP coming soon</p>
         <LyricNote />
       </main>
       <SiteFooter />
