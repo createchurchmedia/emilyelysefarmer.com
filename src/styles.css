@@ -181,7 +181,7 @@ input {
 }
 
 .logo-mark {
-  width: 205px;
+  width: 180px;
   height: auto;
 }
 
@@ -692,7 +692,7 @@ input {
   }
 
   .logo-mark {
-    width: 152px;
+    width: 136px;
   }
 
   .footer-main .logo-mark {
@@ -749,5 +749,15 @@ input {
 
   .lyric-card {
     padding: 32px 16px 24px;
+  }
+}
+
+@media (max-width: 700px) {
+  .logo-mark {
+    width: 152px;
+  }
+
+  .footer-main .logo-mark {
+    width: 156px;
   }
 }
