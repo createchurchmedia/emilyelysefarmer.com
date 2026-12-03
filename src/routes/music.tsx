@@ -18,7 +18,7 @@ function MusicPage() {
             <h1 className="script-title rise">
               <img src="/images/titles/music.png?v=black" alt="Music" />
             </h1>
-            <p className="eyebrow">Coming soon</p>
+            <p className="eyebrow">New EP coming soon</p>
             <a className="btn" href="/signup">
               Get updates
             </a>
