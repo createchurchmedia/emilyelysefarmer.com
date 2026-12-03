@@ -16,7 +16,7 @@ function MusicPage() {
           <img className="album-cover" src="/images/cover.jpg" alt="Pink anemones" />
           <div className="album-copy">
             <h1 className="script-title rise">
-              <img src="/images/titles/music.png?v=black" alt="Music" />
+              <img className="title-music" src="/images/titles/music.png?v=black" alt="Music" />
             </h1>
             <p className="eyebrow">New EP coming soon</p>
             <a className="btn" href="/signup">

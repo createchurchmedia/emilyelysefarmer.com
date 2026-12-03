@@ -347,9 +347,8 @@ input {
 .script-title img {
   display: block;
   width: auto;
-  max-width: min(170px, 52vw);
-  max-height: 48px;
-  height: auto;
+  max-width: 80vw;
+  height: 48px;
   margin: 0 auto;
   object-fit: contain;
 }
@@ -472,6 +471,23 @@ input {
   object-fit: cover;
   border: 4px solid #fff;
   box-shadow: 0 8px 30px rgba(0, 0, 0, 0.22);
+}
+
+/* Each title image is sized so its capital letter matches About. */
+.script-title img.title-videos {
+  height: 56px;
+}
+
+.script-title img.title-signup {
+  height: 71px;
+}
+
+.script-title img.title-shop {
+  height: 73px;
+}
+
+.script-title img.title-music {
+  height: 50px;
 }
 
 .album-copy .script-title {
