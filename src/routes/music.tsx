@@ -20,7 +20,7 @@ function MusicPage() {
             </h1>
             <p className="eyebrow">Coming soon</p>
             <a className="btn" href="/signup">
-              Sign up
+              Get updates
             </a>
           </div>
         </section>
