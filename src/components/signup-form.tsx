@@ -63,7 +63,7 @@ export function SignupForm() {
       {error ? <p className="form-error">{error}</p> : null}
       <div>
         <button className="btn" type="submit" disabled={pending}>
-          {pending ? "Saving…" : "Get an alert"}
+          {pending ? "Saving…" : "Join"}
         </button>
       </div>
     </form>
