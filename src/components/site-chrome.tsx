@@ -166,7 +166,9 @@ export function SiteFooter() {
           ))}
         </div>
         <p className="fine">
-          © {new Date().getFullYear()} Emily Elyse Farmer. All rights reserved.
+          © {new Date().getFullYear()} Emily Elyse Farmer.
+          <br />
+          All rights reserved.
         </p>
       </div>
     </footer>
