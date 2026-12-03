@@ -81,8 +81,8 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
                 <a
                   key={social.label}
                   href={social.href}
-                  target="_blank"
-                  rel="noopener noreferrer"
+                  target={social.href === "#" ? undefined : "_blank"}
+                  rel={social.href === "#" ? undefined : "noopener noreferrer"}
                   aria-label={social.label}
                 >
                   <SocialIcon name={social.label} />
@@ -113,8 +113,8 @@ export function SiteHeader({ overlay = false }: { overlay?: boolean }) {
               <a
                 key={social.label}
                 href={social.href}
-                target="_blank"
-                rel="noopener noreferrer"
+                target={social.href === "#" ? undefined : "_blank"}
+                rel={social.href === "#" ? undefined : "noopener noreferrer"}
                 aria-label={social.label}
               >
                 <SocialIcon name={social.label} />
@@ -134,8 +134,8 @@ export function SocialRow() {
         <a
           key={social.label}
           href={social.href}
-          target="_blank"
-          rel="noopener noreferrer"
+          target={social.href === "#" ? undefined : "_blank"}
+          rel={social.href === "#" ? undefined : "noopener noreferrer"}
           aria-label={social.label}
         >
           <SocialIcon name={social.label} />
@@ -157,8 +157,8 @@ export function SiteFooter() {
             <a
               key={social.label}
               href={social.href}
-              target="_blank"
-              rel="noopener noreferrer"
+              target={social.href === "#" ? undefined : "_blank"}
+              rel={social.href === "#" ? undefined : "noopener noreferrer"}
               aria-label={social.label}
             >
               <SocialIcon name={social.label} />

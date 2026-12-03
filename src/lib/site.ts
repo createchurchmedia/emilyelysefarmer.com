@@ -11,10 +11,10 @@ export const site = {
   socials: [
     { label: "Facebook", href: "https://www.facebook.com/emilyelysemusic" },
     { label: "Instagram", href: "https://www.instagram.com/emilyelysemusic/" },
-    { label: "X", href: "X_LINK_NEEDED" },
+    { label: "X", href: "#" },
     { label: "YouTube", href: "https://www.youtube.com/@EmilyElyseMusic" },
-    { label: "Spotify", href: "SPOTIFY_LINK_NEEDED" },
-    { label: "Apple Music", href: "APPLE_MUSIC_LINK_NEEDED" },
+    { label: "Spotify", href: "#" },
+    { label: "Apple Music", href: "#" },
     { label: "TikTok", href: "https://www.tiktok.com/@emilyelysemusic" },
   ],
 } as const;
