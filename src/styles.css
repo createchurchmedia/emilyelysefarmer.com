@@ -272,7 +272,7 @@ input {
   position: absolute;
   z-index: 1;
   left: 50%;
-  top: 23%;
+  top: 27%;
   transform: translateX(-50%);
   text-align: center;
   width: min(420px, 86vw);
@@ -660,7 +660,7 @@ input {
 
 @media (max-height: 900px) {
   .hero-copy {
-    top: 20%;
+    top: 24%;
   }
 
   .hero-script-img {
@@ -700,7 +700,7 @@ input {
   }
 
   .hero-copy {
-    top: 22%;
+    top: 26%;
   }
 
   .hero-script-img {
